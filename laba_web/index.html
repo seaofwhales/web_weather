@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Погодное приложение</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Погодное приложение</h1>
+            <p>Узнайте текущую погоду в любом городе</p>
+        </header>
+
+        <div class="input-section">
+            <input type="text" id="coordinatesInput" placeholder="Введите координаты (широта,долгота)" />
+            <button id="getWeatherBtn">Показать погоду</button>
+        </div>
+
+        <div class="cities-section">
+            <h2>Популярные города</h2>
+            <div class="cities-grid" id="citiesGrid">
+                
+            </div>
+        </div>
+
+        <div class="loading hidden" id="loading">
+            <div class="spinner"></div>
+            <p>Загрузка данных о погоде...</p>
+        </div>
+
+        <div class="weather-card hidden" id="weatherCard">
+            <h2 class="city-name" id="cityName">Город</h2>
+            <div class="weather-icon" id="weatherIcon">⛅</div>
+            <div class="temperature" id="temperature">0°C</div>
+            <div class="weather-description" id="weatherDescription">Описание погоды</div>
+        </div>
+
+        <div class="error-message" id="errorMessage">
+            Произошла ошибка при получении данных о погоде. Пожалуйста, проверьте введенные координаты и попробуйте снова.
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
